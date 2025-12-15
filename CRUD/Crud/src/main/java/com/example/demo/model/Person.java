@@ -6,7 +6,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "Persona")
+@Table(name = "persona")
 public class Person {
 	@Id
 	private Integer id;
@@ -24,6 +24,10 @@ public class Person {
 		this.surname = surname;
 		this.age = age;
 		this.id = id;
+	}
+	
+	public Person() {
+		super();
 	}
 	
 	
